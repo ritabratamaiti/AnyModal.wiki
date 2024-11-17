@@ -77,8 +77,8 @@ vision_tokenizer = Projector(in_features=vision_model.config.hidden_size, out_fe
 
 # Load LLM components
 from transformers import AutoTokenizer, AutoModelForCausalLM
-llm_tokenizer = AutoTokenizer.from_pretrained("gpt2")
-llm_model = AutoModelForCausalLM.from_pretrained("gpt2")
+llm_tokenizer = AutoTokenizer.from_pretrained("meta-llama/Llama-3.2-1B")
+llm_model = AutoModelForCausalLM.from_pretrained("meta-llama/Llama-3.2-1B")
 
 # Initialize AnyModal
 multimodal_model = MultiModalModel(
